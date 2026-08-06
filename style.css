@@ -569,11 +569,3 @@ section{
     }
 
 }
-@media (max-width:768px){
-
-    .home{
-        flex-direction: column;
-        gap: 3rem;
-    }
-
-}
