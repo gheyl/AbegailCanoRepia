@@ -108,10 +108,9 @@ section{
     gap: 15rem;
 }
 .home-content{
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    text-align: right;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
 }
 .home-content h1{
     font-size: 8rem;
@@ -452,12 +451,12 @@ section{
     justify-content: center;
 }
 
-#typing-text {
-    display: inline-block;
-    width: 100%;
-    max-width: 100%;
-    text-align: center;
-    word-wrap: break-word;
+#typing-text{
+    display:inline-block;
+    width:100%;
+    max-width:100%;
+    text-align:center;
+    white-space:normal;
 }
 
 #typing-text::after {
@@ -490,4 +489,73 @@ section{
     .contact form{
         flex-direction: column;
     }
+}
+
+@media (max-width:768px){
+
+    html{
+        font-size:50%;
+    }
+
+    .header{
+        padding:1.5rem 5%;
+    }
+
+    section{
+        padding:8rem 5%;
+    }
+
+    .home{
+        flex-direction:column;
+        gap:3rem;
+        text-align:center;
+    }
+
+    .home-content{
+        align-items:center;
+        text-align:center;
+    }
+
+    .home-content h1{
+        font-size:4.5rem;
+        line-height:1.2;
+    }
+
+    .home-content h3{
+        font-size:2.5rem;
+        height:auto;
+    }
+
+    .home-content p{
+        font-size:1.6rem;
+    }
+
+    .home-img img{
+        width:250px;
+        max-width:80%;
+    }
+
+    .btn-group{
+        flex-direction:column;
+        width:100%;
+        align-items:center;
+    }
+
+    .btn{
+        width:220px;
+    }
+
+    .social-icons{
+        flex-wrap:wrap;
+    }
+
+    .about{
+        flex-direction:column;
+    }
+
+    .skills-container,
+    .certificates-box{
+        grid-template-columns:1fr;
+    }
+
 }
