@@ -105,13 +105,15 @@ section{
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 15rem;
+    gap: 6rem;
 }
 .home-content{
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
 }
+
 .home-content h1{
     font-size: 8rem;
     font-weight: 700;
@@ -123,9 +125,12 @@ section{
     font-size: 4rem;
 }
 .home-content p{
-    font-size: 1.5rem;
-    font-weight: 500;
+    max-width: 700px;
+    width: 100%;
+    font-size: 1.8rem;
     line-height: 1.8;
+    margin: 2rem auto;
+    color: #d6d6d6;
 }
 .home-img img{
     width: 32vw;
@@ -491,12 +496,19 @@ section{
     }
 }
 
+
 @media (max-width:768px){
 
     html{
         font-size:50%;
     }
 
+    .home-content p{
+        max-width: 95%;
+        font-size: 1.6rem;
+        line-height: 1.8;
+        margin: 2rem auto;
+    }
     .header{
         padding:1.5rem 5%;
     }
@@ -556,6 +568,14 @@ section{
     .skills-container,
     .certificates-box{
         grid-template-columns:1fr;
+    }
+
+}
+@media (max-width:768px){
+
+    .home{
+        flex-direction: column;
+        gap: 3rem;
     }
 
 }
