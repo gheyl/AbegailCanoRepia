@@ -105,7 +105,7 @@ section{
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 6rem;
+    gap: 10rem;
 }
 .home-content{
     display: flex;
@@ -442,10 +442,8 @@ section{
         display: none;
     }
 .home{
-        flex-direction: column-reverse;
-        margin: 5rem 0;
-        gap: 5rem;
-    }
+    flex-direction: column;
+}
 .home-content h3 {
     font-size: 4rem;
     margin: 1rem 0;
