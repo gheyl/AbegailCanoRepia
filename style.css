@@ -515,15 +515,18 @@ section{
         padding:8rem 5%;
     }
 
-    .home{
+   .home{
+        display:flex;
         flex-direction:column;
-        gap:3rem;
-        text-align:center;
+    }
+
+    .home-img{
+        order:-1;
+        margin-bottom:3rem;
     }
 
     .home-content{
-        align-items:center;
-        text-align:center;
+        order:0;
     }
 
     .home-content h1{
